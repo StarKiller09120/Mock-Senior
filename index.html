@@ -51,6 +51,10 @@
   </main>
     <footer><div class="wrap"><div class="footer-top"><div><div class="footer-logo"><span class="footer-jager">JAGER</span> <span class="footer-dot">·</span> <span class="footer-stevens">STEVENS</span> <svg class="footer-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg></div><p class="footer-blurb">An independent ticket for the 2026 classroom mock election.</p></div><div class="footer-cta">A better future<br>starts with <a href="#platform">good ideas.</a></div></div><div class="footer-bottom"><span>© 2026 SADIE JAGER &amp; ELLA STEVENS · PRESIDENT &amp; VICE PRESIDENT</span><span class="disclaimer">Classroom mock election campaign.</span></div></div></footer>
   <script>
+    const tickerTrack = document.querySelector('.ticker-track');
+    const setTickerSpeed = () => { tickerTrack.style.animationDuration = `${tickerTrack.getBoundingClientRect().width * 0.35 / 20}s`; };
+    setTickerSpeed();
+    window.addEventListener('resize', setTickerSpeed);
     const menu = document.querySelector('.menu');
     const nav = document.querySelector('.navlinks');
     const closeMenu = () => { nav.classList.remove('open'); menu.classList.remove('is-open'); menu.setAttribute('aria-expanded', 'false'); menu.setAttribute('aria-label', 'Open navigation'); };
