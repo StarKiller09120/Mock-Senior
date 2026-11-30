@@ -91,3 +91,25 @@
     .photo-jager{color:#ffe45e}.photo-stevens{color:#ff5ca8}.photo-plus{color:#fff;font-size:.8em}
     .photo-caption p{font-size:11px;line-height:1.5;color:#f1f2f4;margin:7px 0 0}.photo-caption p span{color:#53e879;margin:0 4px}
     @media(max-width:680px){.hero-photo{height:clamp(430px,130vw,520px);border-radius:25px}.campaign-photo{object-position:center 54%}.photo-caption{left:12px;right:12px;bottom:12px;padding:15px 16px 14px}.photo-names{font-size:clamp(20px,6vw,27px)}}
+    /* Crisp vector icons and a geometrically centered compact menu control. */
+    .menu{display:grid;place-items:center;position:relative;flex:0 0 42px;width:42px;height:42px;padding:0;line-height:0;font-size:0}
+    .menu-icon{position:relative;display:block;width:18px;height:14px}
+    .menu-icon,.menu-icon:before,.menu-icon:after,.menu-icon>span{box-sizing:border-box}
+    .menu-icon:before,.menu-icon:after,.menu-icon>span{content:"";position:absolute;left:0;width:18px;height:2px;border-radius:2px;background:currentColor;transition:top .18s ease,transform .18s ease,opacity .12s ease}
+    .menu-icon:before{top:1px}.menu-icon>span{top:6px}.menu-icon:after{top:11px}
+    .menu.is-open .menu-icon:before{top:6px;transform:rotate(45deg)}
+    .menu.is-open .menu-icon>span{opacity:0}
+    .menu.is-open .menu-icon:after{top:6px;transform:rotate(-45deg)}
+    .brand-mark svg,.topline-mark svg,.avatar svg,.ticker svg,.date-box svg,.footer-mark{display:block;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+    .brand-mark svg{width:16px;height:16px;stroke-width:1.8}
+    .topline .topline-mark{display:inline-grid;place-items:center;width:13px;height:13px;color:var(--accent-green);margin:0 8px}
+    .topline-mark svg{width:12px;height:12px;stroke-width:2}
+    .avatar svg{width:13px;height:13px;stroke-width:1.8}
+    .ticker b{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center}
+    .ticker b svg{width:14px;height:14px;stroke:currentColor;stroke-width:2;vertical-align:middle}
+    .priority-icon svg{display:block;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .arrow-icon{display:inline-block;flex:none;width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .arrow-icon.arrow-right{width:17px;height:17px}
+    .date-box svg{width:20px;height:20px;stroke-width:1.8}
+    .footer-logo{display:flex;align-items:center;gap:5px}
+    .footer-mark{width:18px;height:18px;stroke:var(--accent-green);stroke-width:1.8}
