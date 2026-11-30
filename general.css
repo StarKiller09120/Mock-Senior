@@ -115,4 +115,4 @@
     .footer-mark{width:18px;height:18px;stroke:var(--accent-green);stroke-width:1.8}
     .topline .topline-separator{color:var(--accent-green);margin:0 8px;font-size:14px;line-height:1}
     .footer-logo .footer-jager,.footer-logo .footer-stevens{color:#f5f5f6}
-    @media(max-width:960px){.menu{display:grid}}
+    @media(max-width:800px){.menu{display:grid}}
