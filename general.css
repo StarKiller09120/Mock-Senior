@@ -114,6 +114,9 @@
     .footer-logo{display:flex;align-items:center;gap:5px}
     .footer-mark{width:18px;height:18px;stroke:#fff;stroke-width:1.8}
     .topline .topline-separator{color:var(--accent-green);margin:0 8px;font-size:14px;line-height:1}
+    .work-progress{width:min(1160px,calc(100% - 64px));margin:12px auto 0;padding:10px 18px;display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid #ffe45e55;border-radius:999px;background:linear-gradient(110deg,#ffe45e12,#34363b 55%,#53e87910);color:#d5d6dc;text-align:center;font-size:12px;line-height:1.5}
+    .work-progress p{margin:0}.work-progress-dot{width:7px;height:7px;flex:none;border-radius:50%;background:#ffe45e;box-shadow:0 0 0 4px #ffe45e22}
+    @media(max-width:680px){.work-progress{width:calc(100% - 36px);margin-top:10px;padding:10px 14px;border-radius:18px;font-size:11px}}
     .footer-logo .footer-jager{color:#ffe45e}.footer-logo .footer-stevens{color:#ff5ca8}
     @media(min-width:801px){.menu{display:none!important}.navlinks,.navlinks.open{display:flex!important;position:static;width:auto;padding:0;background:transparent;border:0;box-shadow:none;flex-direction:row;align-items:center;gap:clamp(12px,2vw,34px)}}
     @media(max-width:800px){.menu{display:grid}}
