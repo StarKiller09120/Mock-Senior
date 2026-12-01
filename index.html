@@ -6,14 +6,14 @@
   <meta name="theme-color" content="#292a2e" />
   <meta name="description" content="Sadie Jager and Ella Stevens for president and vice president in the mock election." />
   <title>Jager–Stevens for President | Mock Election</title>
-  <link rel="stylesheet" href="general.css?v=ticker-22" />
+  <link rel="stylesheet" href="general.css?v=comments-1" />
 </head>
 <body>
   <div class="topline">2026 Mock Election <span class="topline-separator" aria-hidden="true">*</span> Independent Party <span class="topline-separator" aria-hidden="true">*</span> A stronger future starts here</div>
   <header class="wrap nav">
     <a class="brand" href="#home" aria-label="Jager Stevens campaign home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg></span><span class="brand-jager">JAGER</span><span class="brand-dot">·</span><span class="brand-stevens">STEVENS</span></a>
     <button class="menu" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false"><span class="menu-icon" aria-hidden="true"><span></span></span></button>
-    <nav class="navlinks" id="main-navigation" aria-label="Main navigation"><a href="#platform">The platform</a><a href="#team">The ticket</a><a href="#event">Join the campaign</a><a class="nav-cta" href="#vote">Why we’re running <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></a></nav>
+    <nav class="navlinks" id="main-navigation" aria-label="Main navigation"><a href="#platform">The platform</a><a href="#team">The ticket</a><a href="#speech">Our speech</a><a href="#conversation">Join the conversation</a><a class="nav-cta" href="#vote">Why we’re running <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></a></nav>
   </header>
   <main>
     <section class="hero wrap" id="home">
@@ -47,7 +47,37 @@
     </section>
     <section class="quote-band" id="vote"><div class="wrap quote-inner"><div><div class="eyebrow">Why we’re running</div><div class="quote">“A stronger country begins when <em>everyone has a chance</em> to build a good life.”</div><div class="quote-by">Sadie Jager · Candidate for president</div></div><div class="quote-stat"><div class="stat"><strong>01</strong><span>Independent<br>ticket</span></div><div class="stat"><strong>02</strong><span>Candidates ready<br>to listen and lead</span></div><div class="stat"><strong>∞</strong><span>Possibilities worth<br>working toward</span></div><div class="stat"><strong>ALL</strong><span>A future with<br>opportunity for all</span></div></div></div></section>
     <section class="about wrap" id="team"><div class="about-art"><div class="scribble">A future built<br>for everyone.</div></div><div><div class="eyebrow">Two candidates. Independent ideas.</div><h2>Meet the<br>Jager–Stevens ticket.</h2><p class="about-copy"><strong>Sadie Jager, candidate for president,</strong> and <strong>Ella Stevens, candidate for vice president,</strong> are running as Independents. Their campaign brings together ideas from across the political spectrum and focuses on making everyday life better.</p><p class="about-copy">This is a classroom mock election campaign. Explore the platform, compare ideas, and make your voice count.</p><div class="about-sign">Sadie Jager &nbsp; + &nbsp; Ella Stevens</div></div></section>
-    <section class="event" id="event"><div class="wrap event-row"><div class="event-date"><div class="date-box"><small>MOCK</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg></div><div><h3>Be part of the conversation.</h3><p>Explore the platform and take part in our mock election.</p></div></div><a class="button" href="#platform">Read the platform <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></a></div></section>
+    <section class="speech-section wrap" id="speech" aria-labelledby="speech-title">
+      <div class="speech-card">
+        <div class="eyebrow">The candidates’ address</div>
+        <h2 id="speech-title">A message for the future.</h2>
+        <p>Our campaign speech is being prepared. We’ll share it here soon.</p>
+        <div class="speech-signature"><span>Sadie Jager</span><i aria-hidden="true">&amp;</i><span>Ella Stevens</span></div>
+      </div>
+    </section>
+    <section class="discussion-section" id="conversation" aria-labelledby="discussion-title">
+      <div class="wrap">
+        <div class="discussion-heading"><div><div class="eyebrow">Your voice matters</div><h2 id="discussion-title">Join the conversation.</h2></div><p>Share a thought about the ideas that matter to you. Keep it kind, thoughtful, and focused on the campaign.</p></div>
+        <div class="discussion-grid">
+          <form class="comment-form" id="comment-form">
+            <label for="comment-name">First name + last initial</label>
+            <input id="comment-name" name="name" type="text" autocomplete="off" placeholder="For example, Sadie J." pattern="[A-Za-zÀ-ÖØ-öø-ÿ'’-]{1,30} [A-Za-zÀ-ÖØ-öø-ÿ]\." maxlength="33" required aria-describedby="public-name-note" />
+            <p class="field-note" id="public-name-note">This name will be shown with your comment after it’s approved.</p>
+            <label for="comment-body">Your comment</label>
+            <textarea id="comment-body" name="comment" rows="5" maxlength="500" placeholder="What would you like the candidates to hear?" required></textarea>
+            <label class="consent-label"><input id="comment-consent" type="checkbox" required /><span>I understand that my first name + last initial and comment can be seen publicly if approved. I will not include private information.</span></label>
+            <p class="moderation-note">Comments are reviewed before they appear. Inappropriate or unkind behavior won’t be published.</p>
+            <button class="button comment-submit" type="submit">Send for review <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="comments-panel" aria-labelledby="comments-title">
+            <div class="comments-panel-head"><div><span class="live-dot" aria-hidden="true"></span><span class="live-label">Live conversation</span><h3 id="comments-title">Community comments</h3></div><span class="comments-count" id="comments-count">0 posts</span></div>
+            <p class="feed-note">Only approved comments appear here.</p>
+            <div class="comment-feed" id="comment-feed" aria-live="polite"><p class="feed-empty">Loading the conversation…</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
     <footer><div class="wrap"><div class="footer-top"><div><div class="footer-logo"><span class="footer-jager">JAGER</span> <span class="footer-dot">·</span> <span class="footer-stevens">STEVENS</span> <svg class="footer-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg></div><p class="footer-blurb">An independent ticket for the 2026 classroom mock election.</p></div><div class="footer-cta">A better future<br>starts with <a href="#platform">good ideas.</a></div></div><div class="footer-bottom"><span>© 2026 SADIE JAGER &amp; ELLA STEVENS · PRESIDENT &amp; VICE PRESIDENT</span><span class="disclaimer">Classroom mock election campaign.</span></div></div></footer>
   <script>
@@ -64,5 +94,6 @@
     document.addEventListener('click', event => { if (!nav.contains(event.target) && !menu.contains(event.target)) closeMenu(); });
     window.addEventListener('resize', () => { if (window.innerWidth > 960) closeMenu(); });
   </script>
+  <script type="module" src="comments.js?v=1"></script>
 </body>
 </html>
