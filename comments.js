@@ -1,7 +1,6 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import {
   getDatabase,
-  limitToLast,
   onValue,
   orderByChild,
   push,
@@ -30,6 +29,13 @@ const feed = document.querySelector("#comment-feed");
 const count = document.querySelector("#comments-count");
 const submit = form.querySelector('[type="submit"]');
 const namePattern = /^[A-Za-zÀ-ÖØ-öø-ÿ'’-]{1,30} [A-Za-zÀ-ÖØ-öø-ÿ]\.$/;
+
+const commentPanel = document.querySelector(".comments-panel");
+const syncCommentPanelHeight = () => {
+  commentPanel.style.setProperty("--comment-panel-height", `${Math.ceil(form.getBoundingClientRect().height)}px`);
+};
+new ResizeObserver(syncCommentPanelHeight).observe(form);
+syncCommentPanelHeight();
 
 const showStatus = (message, isError = false) => {
   status.textContent = message;
@@ -83,7 +89,7 @@ const renderComments = (snapshot) => {
 };
 
 onValue(
-  query(ref(database, "approvedComments"), orderByChild("createdAt"), limitToLast(20)),
+  query(ref(database, "approvedComments"), orderByChild("createdAt")),
   renderComments,
   (error) => {
     console.error("Unable to load approved comments:", error);
