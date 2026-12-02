@@ -140,7 +140,7 @@
     .comment-form,.comments-panel{border:1px solid #4a4c52;border-radius:26px;background:#34363b;padding:26px;box-shadow:0 18px 45px #0002}
     .comment-form label:not(.consent-label){display:block;margin:0 0 9px;font-size:12px;font-weight:700;color:#f5f5f6}
     .comment-form input[type=text],.comment-form textarea{width:100%;border:1px solid #62646b;border-radius:15px;background:#292a2e;color:#f5f5f6;padding:13px 15px;font:inherit;font-size:13px;outline:none;transition:border-color .18s,box-shadow .18s;resize:vertical}
-    .comment-form textarea{min-height:130px}
+    .comment-form textarea{height:130px;min-height:130px;max-height:130px;resize:none;overflow-y:auto;overscroll-behavior:contain}
     .comment-form input[type=text]:focus,.comment-form textarea:focus{border-color:#5278f2;box-shadow:0 0 0 3px #5278f233}
     .comment-form input::placeholder,.comment-form textarea::placeholder{color:#878a94}
     .field-note,.moderation-note,.feed-note{color:#aeb1ba;font-size:11px;line-height:1.65}
