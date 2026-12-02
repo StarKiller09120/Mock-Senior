@@ -141,6 +141,11 @@
     .discussion-heading>p{max-width:365px;color:#c0c2c9;font-size:13px;line-height:1.75;margin:0 0 4px}
     .discussion-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:18px;align-items:stretch}
     .comment-form,.comments-panel{border:1px solid #4a4c52;border-radius:26px;background:#34363b;padding:26px;box-shadow:0 18px 45px #0002}
+    .comments-unavailable{min-height:150px;flex-direction:row;align-items:center;gap:18px;border-color:#ffe45e66;background:linear-gradient(125deg,#35363b,#30333a 70%)}
+    .unavailable-mark{width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:18px;background:#ffe45e;color:#292a2e}
+    .unavailable-mark svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .comments-unavailable h3{margin:0 0 7px;font-family:var(--display);font-size:20px;letter-spacing:-.04em;color:#f5f5f6}
+    .comments-unavailable p{margin:0;color:#c0c2c9;font-size:14px;line-height:1.7}
     .comment-form label:not(.consent-label){display:block;margin:0 0 9px;font-size:12px;font-weight:700;color:#f5f5f6}
     .comment-form input[type=text],.comment-form textarea{width:100%;border:1px solid #62646b;border-radius:15px;background:#292a2e;color:#f5f5f6;padding:13px 15px;font:inherit;font-size:13px;outline:none;transition:border-color .18s,box-shadow .18s;resize:vertical}
     .comment-form textarea{height:130px;min-height:130px;max-height:130px;resize:none;overflow-y:auto;overscroll-behavior:contain}
@@ -169,5 +174,5 @@
     .comment-card-body{margin:0;color:#f1f2f4;font-size:12px;line-height:1.7;overflow-wrap:anywhere;white-space:pre-wrap}
     .feed-empty{padding:21px;border:1px dashed #ffffff30;border-radius:17px;color:#c0c2c9;font-size:12px;line-height:1.7;text-align:center}
     @media(max-width:800px){.discussion-heading{align-items:flex-start;flex-direction:column;gap:14px}.discussion-grid{grid-template-columns:1fr}.speech-section{padding-top:40px}.discussion-section{padding:75px 0 85px}}
-    @media(max-width:680px){.speech-card{border-radius:24px;padding:28px 24px}.speech-card h2,.discussion-heading h2{font-size:clamp(36px,10vw,48px)}.discussion-section{padding:65px 0 75px}.comment-form,.comments-panel{padding:21px;border-radius:22px}.comments-panel-head{align-items:center}}
+    @media(max-width:680px){.speech-card{border-radius:24px;padding:28px 24px}.speech-card h2,.discussion-heading h2{font-size:clamp(36px,10vw,48px)}.discussion-section{padding:65px 0 75px}.comment-form,.comments-panel{padding:21px;border-radius:22px}.comments-panel-head{align-items:center}.comments-unavailable{align-items:flex-start;gap:14px}.unavailable-mark{width:46px;height:46px;border-radius:15px}.comments-unavailable h3{font-size:18px}}
     @media(prefers-reduced-motion:reduce){.live-dot{animation:none;box-shadow:0 0 0 4px #53e87924}}
