@@ -2,9 +2,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebas
 import {
   getDatabase,
   onValue,
-  orderByChild,
   push,
-  query,
   ref,
   serverTimestamp
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
@@ -89,7 +87,7 @@ const renderComments = (snapshot) => {
 };
 
 onValue(
-  query(ref(database, "approvedComments"), orderByChild("createdAt")),
+  ref(database, "approvedComments"),
   renderComments,
   (error) => {
     console.error("Unable to load approved comments:", error);
