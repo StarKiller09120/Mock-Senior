@@ -51,7 +51,9 @@ const formatDate = (timestamp) => {
 
 const renderComments = (snapshot) => {
   const comments = [];
-  snapshot.forEach((child) => comments.push({ id: child.key, ...child.val() }));
+  snapshot.forEach((child) => {
+    comments.push({ id: child.key, ...child.val() });
+  });
   comments.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
   count.textContent = `${comments.length} ${comments.length === 1 ? "post" : "posts"}`;
 
