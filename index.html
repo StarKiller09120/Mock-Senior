@@ -62,10 +62,24 @@
     </section>
     <section class="discussion-section" id="conversation" aria-labelledby="discussion-title">
       <div class="wrap">
-        <div class="discussion-heading"><div><div class="eyebrow">Your voice matters</div><h2 id="discussion-title">Join the conversation.</h2></div><p>Comments are currently unavailable. Please check back later.</p></div>
-        <div class="comments-panel comments-unavailable" role="status" aria-live="polite">
-          <span class="unavailable-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 4 4v5a2 2 0 0 1-2 2h-1l-3-3H9l-3 3H5a2 2 0 0 1-2-2v-5a4 4 0 0 1 4-4Z"/><path d="M8 12h4M10 10v4M16 12h.01"/></svg></span>
-          <div><h3>Commenting is currently unavailable</h3><p>We’ve paused the comment form and live feed for now. Please check back later.</p></div>
+        <div class="discussion-heading"><div><div class="eyebrow">Your voice matters</div><h2 id="discussion-title">Join the conversation.</h2></div><p>Share a thought about the ideas that matter to you. Comments are reviewed before appearing. Keep it kind, thoughtful, and focused on the campaign.</p></div>
+        <div class="discussion-grid">
+          <form class="comment-form" id="comment-form">
+            <label for="comment-name">First name + last initial</label>
+            <input id="comment-name" name="name" type="text" autocomplete="off" placeholder="For example, Sadie J." pattern="[A-Za-zÀ-ÖØ-öø-ÿ'’-]{1,30} [A-Za-zÀ-ÖØ-öø-ÿ]\." maxlength="33" required aria-describedby="public-name-note" />
+            <p class="field-note" id="public-name-note">Your first name + last initial will appear with your comment if it’s approved.</p>
+            <label for="comment-body">Your comment</label>
+            <textarea id="comment-body" name="comment" rows="5" maxlength="500" placeholder="What would you like the candidates to hear?" required></textarea>
+            <label class="consent-label"><input id="comment-consent" type="checkbox" required /><span>I understand that my first name + last initial and comment can be seen publicly if approved. I will not include private information.</span></label>
+            <p class="moderation-note">Comments are reviewed before they appear. Inappropriate or unkind behavior won’t be published.</p>
+            <button class="button comment-submit" type="submit">Send for review <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="comments-panel" aria-labelledby="comments-title">
+            <div class="comments-panel-head"><div><span class="live-dot" aria-hidden="true"></span><span class="live-label">Live conversation</span><h3 id="comments-title">Community comments</h3></div><span class="comments-count" id="comments-count">0 posts</span></div>
+            <p class="feed-note">Only approved comments appear here.</p>
+            <div class="comment-feed" id="comment-feed" aria-live="polite"><p class="feed-empty">Loading the conversation…</p></div>
+          </div>
         </div>
       </div>
     </section>
@@ -85,5 +99,6 @@
     document.addEventListener('click', event => { if (!nav.contains(event.target) && !menu.contains(event.target)) closeMenu(); });
     window.addEventListener('resize', () => { if (window.innerWidth > 960) closeMenu(); });
   </script>
+  <script type="module" src="comments.js?v=3"></script>
 </body>
 </html>
