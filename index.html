@@ -49,20 +49,27 @@
     <section class="campaign-media section wrap" id="campaign-media" aria-labelledby="campaign-media-title">
       <div class="section-head"><div><div class="eyebrow">Ideas in focus</div><h2 id="campaign-media-title">Campaign<br>media.</h2></div><p class="section-intro">Take a closer look at two of our campaign priorities, then watch the campaign ad.</p></div>
       <div class="poster-gallery">
-        <a class="poster-card" href="Poster%20Previews/01-healthcare.svg?v=embedded-photo-1" target="_blank" rel="noreferrer" aria-label="Open the healthcare campaign poster">
+        <button class="poster-card" type="button" data-poster-src="Poster%20Previews/01-healthcare.svg?v=embedded-photo-1" data-poster-title="Healthcare within reach" aria-label="Zoom in on the healthcare campaign poster">
           <img src="Poster%20Previews/01-healthcare.svg?v=embedded-photo-1" alt="Campaign poster: Healthcare within reach. Work toward affordable healthcare so families can get the care they need without overwhelming costs." loading="lazy" />
-          <span class="poster-card-caption"><span><small>01 / HEALTH</small><strong>Healthcare within reach</strong></span><span class="poster-open" aria-hidden="true">↗</span></span>
-        </a>
-        <a class="poster-card" href="Poster%20Previews/02-education-jobs.svg?v=embedded-photo-1" target="_blank" rel="noreferrer" aria-label="Open the education and jobs campaign poster">
+          <span class="poster-card-caption"><span><small>01 / HEALTH</small><strong>Healthcare within reach</strong></span><span class="poster-open" aria-hidden="true">+</span></span>
+        </button>
+        <button class="poster-card" type="button" data-poster-src="Poster%20Previews/02-education-jobs.svg?v=embedded-photo-1" data-poster-title="Invest in education &amp; jobs" aria-label="Zoom in on the education and jobs campaign poster">
           <img src="Poster%20Previews/02-education-jobs.svg?v=embedded-photo-1" alt="Campaign poster: Invest in education and jobs. Expand access to education and skills, grow opportunity, and support a strong national workforce." loading="lazy" />
-          <span class="poster-card-caption"><span><small>02 / OPPORTUNITY</small><strong>Invest in education &amp; jobs</strong></span><span class="poster-open" aria-hidden="true">↗</span></span>
-        </a>
+          <span class="poster-card-caption"><span><small>02 / OPPORTUNITY</small><strong>Invest in education &amp; jobs</strong></span><span class="poster-open" aria-hidden="true">+</span></span>
+        </button>
       </div>
       <article class="campaign-ad" aria-labelledby="campaign-ad-title">
         <div class="campaign-ad-copy"><div class="eyebrow">The campaign ad</div><h3 id="campaign-ad-title">A stronger future starts here.</h3><p>See the Jager–Stevens campaign in action. The ad is here in its own video player, separate from the candidate ticket.</p><span class="campaign-ad-tag"><span aria-hidden="true"></span> Jager–Stevens · Independent Party</span></div>
-        <div class="campaign-video-frame"><video controls playsinline preload="metadata" poster="Images/campaign-team.png" aria-label="Jager–Stevens campaign advertisement"><source src="campaign-ad.mp4" type="video/mp4" />Your browser does not support video playback. <a href="campaign-ad.mp4">Open the campaign ad.</a></video></div>
+        <div class="campaign-video-frame"><video controls playsinline preload="metadata" poster="Images/campaign-team.png" aria-label="Jager–Stevens campaign advertisement"><source src="https://github.com/StarKiller09120/Mock-Senior/releases/download/campaign-ad-1080p/campaign-ad-1080.mp4" type="video/mp4" />Your browser does not support video playback. <a href="https://github.com/StarKiller09120/Mock-Senior/releases/download/campaign-ad-1080p/campaign-ad-1080.mp4">Open the campaign ad.</a></video></div>
       </article>
     </section>
+    <dialog class="poster-dialog" id="poster-dialog" aria-labelledby="poster-dialog-title">
+      <div class="poster-dialog-inner">
+        <button class="poster-dialog-close" type="button" aria-label="Close enlarged poster">×</button>
+        <img id="poster-dialog-image" src="" alt="" />
+        <p id="poster-dialog-title"></p>
+      </div>
+    </dialog>
     <section class="quote-band" id="vote"><div class="wrap quote-inner"><div><div class="eyebrow">Why we’re running</div><div class="quote">“A stronger country begins when <em>everyone has a chance</em> to build a good life.”</div><div class="quote-by">Sadie Jager · Candidate for president</div></div><div class="quote-stat"><div class="stat"><strong>01</strong><span>Independent<br>ticket</span></div><div class="stat"><strong>02</strong><span>Candidates ready<br>to listen and lead</span></div><div class="stat"><strong>∞</strong><span>Possibilities worth<br>working toward</span></div><div class="stat"><strong>ALL</strong><span>A future with<br>opportunity for all</span></div></div></div></section>
     <section class="about wrap" id="team"><div class="about-art"><div class="scribble">A future built<br>for everyone.</div></div><div><div class="eyebrow">Two candidates. Independent ideas.</div><h2>Meet the<br>Jager–Stevens ticket.</h2><p class="about-copy"><strong>Sadie Jager, candidate for president,</strong> and <strong>Ella Stevens, candidate for vice president,</strong> are running as Independents. Their speech focuses on healthcare, higher education, food security, clean water, mental-health support, public safety, and border security.</p><p class="about-copy">Their central question is simple: where do you see yourself in five years? This is a classroom mock election campaign. Explore the proposals, compare ideas, and make your voice count.</p><div class="about-sign">Sadie Jager &nbsp; + &nbsp; Ella Stevens</div></div></section>
     <section class="speech-section wrap" id="speech" aria-labelledby="speech-title">
@@ -115,6 +122,17 @@
     document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
     document.addEventListener('click', event => { if (!nav.contains(event.target) && !menu.contains(event.target)) closeMenu(); });
     window.addEventListener('resize', () => { if (window.innerWidth > 960) closeMenu(); });
+    const posterDialog = document.querySelector('#poster-dialog');
+    const posterDialogImage = document.querySelector('#poster-dialog-image');
+    const posterDialogTitle = document.querySelector('#poster-dialog-title');
+    document.querySelectorAll('.poster-card').forEach(card => card.addEventListener('click', () => {
+      posterDialogImage.src = card.dataset.posterSrc;
+      posterDialogImage.alt = card.querySelector('img').alt;
+      posterDialogTitle.textContent = card.dataset.posterTitle;
+      posterDialog.showModal();
+    }));
+    document.querySelector('.poster-dialog-close').addEventListener('click', () => posterDialog.close());
+    posterDialog.addEventListener('click', event => { if (event.target === posterDialog) posterDialog.close(); });
   </script>
   <script type="module" src="comments.js?v=3"></script>
 </body>
