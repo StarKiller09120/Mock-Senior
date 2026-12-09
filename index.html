@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#292a2e" />
   <meta name="description" content="Sadie Jager and Ella Stevens for president and vice president in the mock election." />
   <title>Jager–Stevens for President | Mock Election</title>
-  <link rel="stylesheet" href="general.css?v=campaign-ad-curved-outline-5" />
+  <link rel="stylesheet" href="general.css?v=campaign-ad-curved-outline-6" />
 </head>
 <body>
   <div class="topline">2026 Mock Election <span class="topline-separator" aria-hidden="true">*</span> Independent Party <span class="topline-separator" aria-hidden="true">*</span> A stronger future starts here</div>
@@ -59,9 +59,18 @@
       </div>
       <article class="campaign-ad" aria-labelledby="campaign-ad-title">
         <div class="campaign-ad-copy"><div class="eyebrow">The campaign ad</div><h3 id="campaign-ad-title">A stronger future starts here.</h3><p>See the Jager–Stevens campaign in action. The ad is here in its own video player, separate from the candidate ticket.</p><span class="campaign-ad-tag"><span aria-hidden="true"></span> Jager–Stevens · Independent Party</span></div>
-        <div class="campaign-video-frame"><button class="campaign-video-launch" type="button" aria-label="Play the Jager–Stevens campaign ad"><img src="Images/campaign-ad-cover.svg?v=poster-gradient-10" alt="" /></button></div>
+        <div class="campaign-video-frame"><button class="campaign-video-launch" type="button" aria-label="Read video quality instructions"><img src="Images/campaign-ad-cover.svg?v=poster-gradient-10" alt="" /></button></div>
       </article>
     </section>
+    <dialog class="campaign-quality-dialog" id="campaign-quality-dialog" aria-labelledby="campaign-quality-title">
+      <div class="campaign-quality-dialog-inner">
+        <button class="campaign-quality-close" type="button" aria-label="Close video quality instructions">×</button>
+        <p class="campaign-quality-kicker">Watch in full quality</p>
+        <h2 id="campaign-quality-title">Please change resolution to 2160p (4K) before watching.</h2>
+        <p>When the player opens, choose <strong>Settings → Quality → 2160p (4K)</strong>. The 4K option may take a moment to appear. Playback will stay paused until you press play.</p>
+        <button class="campaign-quality-continue" type="button">Open the video player</button>
+      </div>
+    </dialog>
     <dialog class="poster-dialog" id="poster-dialog" aria-labelledby="poster-dialog-title">
       <div class="poster-dialog-inner">
         <button class="poster-dialog-close" type="button" aria-label="Close enlarged poster">×</button>
@@ -134,11 +143,16 @@
     document.querySelector('.poster-dialog-close').addEventListener('click', () => posterDialog.close());
     posterDialog.addEventListener('click', event => { if (event.target === posterDialog) posterDialog.close(); });
     const campaignFrame = document.querySelector('.campaign-video-frame');
-    document.querySelector('.campaign-video-launch').addEventListener('click', () => {
+    const qualityDialog = document.querySelector('#campaign-quality-dialog');
+    document.querySelector('.campaign-video-launch').addEventListener('click', () => qualityDialog.showModal());
+    document.querySelector('.campaign-quality-close').addEventListener('click', () => qualityDialog.close());
+    qualityDialog.addEventListener('click', event => { if (event.target === qualityDialog) qualityDialog.close(); });
+    document.querySelector('.campaign-quality-continue').addEventListener('click', () => {
+      qualityDialog.close();
       const player = document.createElement('iframe');
-      player.src = 'https://www.youtube-nocookie.com/embed/Gho73hwWMQI?rel=0&autoplay=1&playsinline=1';
+      player.src = 'https://www.youtube-nocookie.com/embed/Gho73hwWMQI?rel=0&autoplay=0&playsinline=1';
       player.title = 'Jager–Stevens 2026 mock election campaign advertisement';
-      player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      player.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       player.referrerPolicy = 'strict-origin-when-cross-origin';
       player.allowFullscreen = true;
       player.loading = 'lazy';
