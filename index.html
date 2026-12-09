@@ -125,6 +125,7 @@
     const posterDialogImage = document.querySelector('#poster-dialog-image');
     const posterDialogTitle = document.querySelector('#poster-dialog-title');
     document.querySelectorAll('.poster-card').forEach(card => card.addEventListener('click', () => {
+      posterDialog.dataset.posterAccent = card.dataset.posterSrc.includes("01-healthcare") ? "healthcare" : "education";
       posterDialogImage.src = card.dataset.posterSrc;
       posterDialogImage.alt = card.querySelector('img').alt;
       posterDialogTitle.textContent = card.dataset.posterTitle;
