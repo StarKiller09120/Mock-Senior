@@ -134,6 +134,18 @@
     .campaign-ad-tag span{width:9px;height:9px;border-radius:50%;background:#53e879;box-shadow:0 0 14px #53e87988}
     .campaign-video-frame{overflow:hidden;border:1px solid #ffffff25;border-radius:24px;background:#17191d;box-shadow:0 16px 42px #0005;aspect-ratio:16/9}
     .campaign-video-frame iframe{display:block;width:100%;height:100%;border:0;background:#17191d}.campaign-video-launch{position:relative;display:block;width:100%;height:100%;padding:0;overflow:hidden;border:0;background:#17191d;cursor:pointer}.campaign-video-launch img{display:block;width:100%;height:100%;object-fit:cover}.campaign-video-launch:focus-visible{outline:3px solid #53e879;outline-offset:-4px}
+    .campaign-quality-dialog{width:min(520px,calc(100vw - 32px));max-width:none;padding:0;overflow:visible;border:1px solid #53e879;border-radius:26px;background:#292a2e;color:#f5f5f6;box-shadow:0 30px 100px #0009}
+    .campaign-quality-dialog::backdrop{background:#101115df;backdrop-filter:blur(8px)}
+    .campaign-quality-dialog-inner{position:relative;padding:30px}
+    .campaign-quality-kicker{margin:0 46px 12px 0;color:#53e879;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .campaign-quality-dialog h2{margin:0 34px 14px 0;font-family:var(--display);font-size:clamp(24px,5vw,32px);line-height:1.12;letter-spacing:-.05em}
+    .campaign-quality-dialog-inner>p:not(.campaign-quality-kicker){margin:0 0 22px;color:#c0c2c9;line-height:1.6}
+    .campaign-quality-dialog strong{color:#ffe45e}
+    .campaign-quality-continue{width:100%;min-height:48px;border:0;border-radius:16px;background:#53e879;color:#22252a;font:700 14px var(--display);cursor:pointer}
+    .campaign-quality-close{position:absolute;top:16px;right:16px;width:36px;height:36px;padding:0;display:grid;place-items:center;border:1px solid #53e879;border-radius:50%;background:#33353a;color:#fff;font-size:23px;line-height:1;cursor:pointer}
+    .campaign-quality-close:focus-visible,.campaign-quality-continue:focus-visible{outline:3px solid #ffe45e;outline-offset:3px}
+    @media(max-width:600px){.campaign-quality-dialog{width:calc(100vw - 24px);border-radius:22px}.campaign-quality-dialog-inner{padding:24px 20px 20px}}
+
     @media(max-width:820px){.campaign-ad{grid-template-columns:1fr;gap:24px}.campaign-ad-copy p{max-width:560px}}
     @media(max-width:600px){.poster-gallery{grid-template-columns:1fr;gap:16px}.poster-card{border-radius:23px}.poster-card-caption{min-height:74px;padding:14px 16px}.campaign-ad{margin-top:20px;padding:22px 18px 18px;border-radius:25px;box-shadow:0 16px 40px #0003}.campaign-ad:before{border-left-width:7px}.campaign-video-frame{border-radius:17px}}
     .topline .topline-separator{color:var(--accent-green);margin:0 8px;font-size:14px;line-height:1}
