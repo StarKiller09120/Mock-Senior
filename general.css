@@ -116,8 +116,8 @@
     /* Campaign posters and the standalone campaign advertisement. */
     .poster-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .poster-card{display:block;overflow:hidden;border:1px solid #484a50;border-radius:28px;background:#34363b;box-shadow:0 18px 45px #0003;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
-    .poster-card:hover{transform:translateY(-5px);border-color:#53e879;box-shadow:0 24px 54px #0005}
-    .poster-card:focus-visible{outline:3px solid #53e879;outline-offset:4px}
+    .poster-card:hover{transform:translateY(-5px);border-color:#ffe45e;box-shadow:0 24px 54px #0005}.poster-card:first-child:hover{border-color:#53e879}
+    .poster-card:focus-visible{outline:3px solid #ffe45e;outline-offset:4px}.poster-card:first-child:focus-visible{outline-color:#53e879}
     .poster-card img{display:block;width:100%;height:auto;aspect-ratio:850/1100;object-fit:cover;background:#34363b}
     .poster-card-caption{min-height:82px;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #ffffff14}
     .poster-card-caption small{display:block;color:#53e879;font-size:9px;font-weight:800;letter-spacing:.15em;margin-bottom:6px}
@@ -202,7 +202,7 @@
     .poster-gallery{align-items:stretch;gap:24px}
     .poster-card{width:100%;padding:0;color:inherit;text-align:left;cursor:zoom-in;font:inherit;appearance:none;-webkit-appearance:none}
     .poster-card img{pointer-events:none}
-    .poster-card:focus-visible{outline:3px solid #53e879;outline-offset:5px}
+    .poster-card:focus-visible{outline:3px solid #ffe45e;outline-offset:5px}.poster-card:first-child:focus-visible{outline-color:#53e879}
     .poster-dialog{width:min(1080px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:0;overflow:hidden;border:1px solid #5b5d64;border-radius:28px;background:#292a2e;color:#f5f5f6;box-shadow:0 30px 100px #0009}
     .poster-dialog::backdrop{background:#101115df;backdrop-filter:blur(8px)}
     .poster-dialog-inner{position:relative;display:grid;place-items:center;padding:18px 18px 14px}
