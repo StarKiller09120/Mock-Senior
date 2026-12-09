@@ -19,7 +19,7 @@
 <text x="124" y="89" class="display" fill="#ffe45e" font-size="23" letter-spacing="-1.2">JAGER</text><text x="202" y="89" class="display" fill="#ff5ca8" font-size="23" letter-spacing="-1.2"><tspan fill="#fff">·</tspan> STEVENS</text>
 <text x="72" y="133" class="sans muted" font-size="12" font-weight="800" letter-spacing="2.1">INDEPENDENT TICKET  ·  2026 MOCK ELECTION</text>
 <text x="72" y="190" class="sans" fill="#ffe45e" font-size="13" font-weight="800" letter-spacing="1.8">02 / OPPORTUNITY</text>
-<rect x="72" y="213" width="58" height="58" rx="20" fill="#53e879"/>
+<rect x="72" y="213" width="58" height="58" rx="20" fill="#ffe45e"/>
 <g transform="translate(89 230)" fill="none" stroke="#292a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 19V3M2 19h22"/><path d="M5 15l5-5 4 3 7-8M16 5h5v5" stroke="#292a2e"/><circle cx="21" cy="5" r="2.7" fill="#292a2e" stroke="none"/></g>
 <text x="72" y="339" class="headline">Invest in</text><text x="72" y="402" class="headline">education &amp; jobs.</text>
 <text x="72" y="466" class="bodycopy">Expand access to education and skills, grow</text><text x="72" y="494" class="bodycopy">opportunity, and support a strong national</text><text x="72" y="522" class="bodycopy">workforce.</text>
