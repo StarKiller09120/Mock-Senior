@@ -11,7 +11,7 @@
 <circle cx="1520" cy="120" r="480" fill="url(#wash)"/>
 <circle cx="1710" cy="930" r="400" fill="#53e879" opacity=".05"/>
 <rect x="78" y="78" width="1764" height="924" rx="52" fill="#2b2c31" stroke="#5b5d64" stroke-opacity=".72" stroke-width="3" filter="url(#shadow)"/>
-<path d="M 130 78 C 101.3 78 78 101.3 78 130 V 950 C 78 978.7 101.3 1002 130 1002" fill="none" stroke="url(#outline-blend)" stroke-width="12" stroke-linejoin="round"/>
+<path d="M 130 86 C 105.7 86 86 105.7 86 130 V 950 C 86 974.3 105.7 994 130 994" fill="none" stroke="url(#outline-blend)" stroke-width="12" stroke-linejoin="round"/>
 <text x="164" y="212" fill="#ffe45e" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" letter-spacing="11">2026 MOCK ELECTION  ·  INDEPENDENT PARTY</text>
 <text x="160" y="428" fill="#f5f5f6" font-family="Arial,Helvetica,sans-serif" font-size="100" font-weight="700" letter-spacing="-4">A STRONGER FUTURE</text>
 <text x="160" y="552" fill="#f5f5f6" font-family="Arial,Helvetica,sans-serif" font-size="100" font-weight="700" letter-spacing="-4">STARTS <tspan fill="#ff5ca8">HERE.</tspan></text>
