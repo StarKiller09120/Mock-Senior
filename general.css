@@ -116,13 +116,15 @@
     /* Campaign posters and the standalone campaign advertisement. */
     .poster-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .poster-card{display:block;overflow:hidden;border:1px solid #484a50;border-radius:28px;background:#34363b;box-shadow:0 18px 45px #0003;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
-    .poster-card:hover{transform:translateY(-5px);border-color:#ffe45e;box-shadow:0 24px 54px #0005}
-    .poster-card:focus-visible{outline:3px solid #ffe45e;outline-offset:4px}
+    .poster-card:hover{transform:translateY(-5px);border-color:#53e879;box-shadow:0 24px 54px #0005}
+    .poster-card:focus-visible{outline:3px solid #53e879;outline-offset:4px}
     .poster-card img{display:block;width:100%;height:auto;aspect-ratio:850/1100;object-fit:cover;background:#34363b}
     .poster-card-caption{min-height:82px;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #ffffff14}
     .poster-card-caption small{display:block;color:#53e879;font-size:9px;font-weight:800;letter-spacing:.15em;margin-bottom:6px}
+    .poster-card:nth-child(2) .poster-card-caption small{color:#ffe45e}
     .poster-card-caption strong{font-family:var(--display);font-size:clamp(15px,1.8vw,21px);letter-spacing:-.04em;color:#f5f5f6}
     .poster-open{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:50%;background:#ffe45e;color:#292a2e;font-size:18px;font-weight:700}
+    .poster-card:first-child .poster-open{background:#53e879;color:#292a2e}
     .campaign-ad{position:relative;isolation:isolate;margin-top:28px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(24px,4vw,54px);align-items:center;border:1px solid #505158;border-radius:32px;background:linear-gradient(120deg,#34363b 0%,#2e3035 100%);box-shadow:0 20px 50px #0002}
     .campaign-ad:before{content:"";position:absolute;inset:0;border-left:7px solid #ffe45e;border-radius:inherit;pointer-events:none;z-index:1}
     .campaign-ad>*{position:relative;z-index:2}
@@ -200,7 +202,7 @@
     .poster-gallery{align-items:stretch;gap:24px}
     .poster-card{width:100%;padding:0;color:inherit;text-align:left;cursor:zoom-in;font:inherit;appearance:none;-webkit-appearance:none}
     .poster-card img{pointer-events:none}
-    .poster-card:focus-visible{outline:3px solid #ffe45e;outline-offset:5px}
+    .poster-card:focus-visible{outline:3px solid #53e879;outline-offset:5px}
     .poster-dialog{width:min(1080px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:0;overflow:hidden;border:1px solid #5b5d64;border-radius:28px;background:#292a2e;color:#f5f5f6;box-shadow:0 30px 100px #0009}
     .poster-dialog::backdrop{background:#101115df;backdrop-filter:blur(8px)}
     .poster-dialog-inner{position:relative;display:grid;place-items:center;padding:18px 18px 14px}
