@@ -133,10 +133,6 @@
     @media(max-width:820px){.campaign-ad{grid-template-columns:1fr;gap:24px}.campaign-ad-copy p{max-width:560px}}
     @media(max-width:600px){.poster-gallery{grid-template-columns:1fr;gap:16px}.poster-card{border-radius:23px}.poster-card-caption{min-height:74px;padding:14px 16px}.campaign-ad{margin-top:20px;padding:22px 18px 18px;border-radius:25px;box-shadow:inset 5px 0 #ffe45e,0 16px 40px #0003}.campaign-video-frame{border-radius:17px}}
     .topline .topline-separator{color:var(--accent-green);margin:0 8px;font-size:14px;line-height:1}
-    .work-progress{width:min(1160px,calc(100% - 64px));margin:12px auto 0;padding:10px 18px;display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid #ffffff55;border-radius:999px;background:linear-gradient(110deg,#ffffff0c,#34363b 55%,#53e87910);color:#d5d6dc;text-align:center;font-size:12px;line-height:1.5}
-    .work-progress p{margin:0}.work-progress-dot{width:7px;height:7px;flex:none;border-radius:50%;background:#ff6475;box-shadow:0 0 0 4px #ff647533;animation:progress-pulse 1.8s ease-in-out infinite}
-    @keyframes progress-pulse{0%,100%{opacity:1;box-shadow:0 0 0 4px #ff647533}50%{opacity:.5;box-shadow:0 0 0 7px #ff647510}}
-    @media(max-width:680px){.work-progress{width:calc(100% - 36px);margin-top:10px;padding:10px 14px;border-radius:18px;font-size:11px}}
     .footer-logo .footer-jager{color:#ffe45e}.footer-logo .footer-stevens{color:#ff5ca8}
     @media(min-width:801px){.menu{display:none!important}.navlinks,.navlinks.open{display:flex!important;position:static;width:auto;padding:0;background:transparent;border:0;box-shadow:none;flex-direction:row;align-items:center;gap:clamp(12px,2vw,34px)}}
     @media(max-width:800px){.menu{display:grid}}
